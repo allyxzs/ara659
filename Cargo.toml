@@ -1,0 +1,18 @@
+[package]
+name = "ara659"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 659 Etiquetador Automático — arquivos etiquetados pelo conteúdo, não pelo nome, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara659"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara659"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
